@@ -57,7 +57,7 @@ jobs:
       - name: Extrair projeto
         run: |
           mkdir -p "$RUNNER_TEMP/projeto"
-          unzip -q NexusDesktop-corrigido-kotlin-v2.zip \
+          unzip -q NexusDesktop-corrigido-kotlin-v3.zip \
             -d "$RUNNER_TEMP/projeto"
 
           PROJECT=$(find "$RUNNER_TEMP/projeto" \
